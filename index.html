@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="da"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rationel Panik · På vej</title>
+<style>
+*{box-sizing:border-box}body{--bg:#141413;--fg:#f6f1e4;--dim:#b9b6ad;--ink:#f6b839;--gold:#ffbf3d;margin:auto;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif;max-width:1640px;padding:0 6vw;min-height:100svh;display:flex;flex-direction:column}
+body.light{--bg:#f4efe3;--fg:#191917;--dim:#59574f;--ink:#a34809}
+header,footer,.brand,button,aside{display:flex;align-items:center}header,footer{justify-content:space-between;padding:26px 0}header{border-bottom:1px solid #8885}.brand{font-weight:900;font-size:clamp(20px,2vw,34px);letter-spacing:-.065em;gap:.22em}.brand span,h1 span{color:var(--ink)}.brand svg{width:1.55em;margin-right:.17em}
+button{color:inherit;background:none;border:1px solid #8887;border-radius:99px;cursor:pointer;min-height:46px;padding:0 19px;font:bold 15px Arial;gap:12px}button:hover{border-color:var(--ink)}button:active{transform:translateY(2px)}#theme{padding:10px;width:46px;justify-content:center}#theme svg{width:23px}
+main{flex:1;display:grid;grid-template-columns:48% 52%;align-items:center;padding:3vh 0}aside,footer{font: bold 12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:.11em;color:var(--dim)}aside:before{content:'';width:8px;height:8px;border-radius:50%;background:#a7bf9c;margin-right:12px;box-shadow:0 0 0 4px #a7bf9c18}
+h1{font-size:clamp(45px,6.42vw,108px);letter-spacing:-.079em;line-height:.96;margin:.34em 0 .28em;font-weight:900}p{font-size:clamp(17px,1.76vw,30px);margin:0 0 1.65em;letter-spacing:-.035em;color:var(--dim)}strong{color:var(--fg)}#check{background:var(--gold);color:#171513;border:0;padding:16px 24px}#check:hover{background:#ffcf6a}#check svg{width:19px}figure{margin:0 -4% 0 -7%;transform:rotate(-3deg)}figure svg{width:100%;display:block;max-height:73vh;overflow:visible}footer{border-top:1px solid #8885;text-transform:none;font:15px/1.45 Arial;letter-spacing:0}footer b{color:var(--fg)}
+@media(max-width:760px){header,footer{padding:15px 0}main{display:flex;flex-direction:column;justify-content:center;padding:10px 0 28px}figure{order:-1;width:100%;margin:-2% 0 1%}figure svg{height:clamp(230px,39svh,410px)}section{text-align:center}aside,button{justify-content:center;margin:auto}h1{font-size:clamp(44px,12.5vw,71px)}p{margin-bottom:20px}footer{flex-direction:column;font-size:14px}aside{font-size:10px}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 60 48" fill="currentColor"><path d="M1 4L30 15 59 4 52 33 30 46 8 33Z"/><path fill="var(--bg)" d="M9 17L28 23Q12 36 9 17M51 17L32 23Q48 36 51 17"/><path fill="var(--ink)" d="M25 29L35 29 30 38Z"/></svg>Rationel <span>Panik</span></div>
+<button id="theme" aria-label="Skift til lyst tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></button></header>
+<main><section><aside>Rationel Panik er på vej</aside><h1>Jeg var aldrig<br><span>i tvivl.</span></h1>
+<p aria-live="polite" id="line">Jeg tjekkede kun kursen <strong>47 gange.</strong></p>
+<button id="check"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.6" fill="none"><path d="M21 11A9 9 0 1 0 20 17M21 3v8h-8"/></svg>Tjek kursen igen</button></section>
+<figure><svg viewBox="0 0 620 580" role="img" aria-label="En selvtilfreds hornugle med ravgule øjne og en skæv spraymalet krone foran en slingrende kursgraf">
+<defs>
+<filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence baseFrequency=".085" numOctaves="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4"/></filter>
+<pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#171611"/></pattern>
+<g id="half">
+<path fill="#101110" d="M322 151Q275 132 235 146L128 86 148 157 136 148 163 226Q130 264 155 331L141 323 166 383Q113 441 140 522L155 496 155 526 270 550 322 518Z"/>
+<path fill="#ddd5be" d="M167 144L245 179 226 158 282 178 262 162 310 178 319 367 257 409 203 367 231 371 184 329 196 333 165 278 184 232Z"/>
+<path fill="#101110" d="M159 128L236 183 211 178 310 226 317 298 290 332 269 317Q189 328 179 262L192 235Z"/>
+<circle cx="247" cy="254" r="47" fill="#f3a927"/><circle cx="250" cy="249" r="30" fill="#0c0d0d"/><circle cx="262" cy="261" r="5" fill="#f8efdd"/>
+<path fill="#101110" d="M177 185L306 218 301 272 182 246Z"/>
+<path fill="#f7edda" d="M163 160L270 206 248 185 310 220 310 263 263 242 279 244 197 218 216 218Z"/>
+<path fill="#918976" d="M209 228L292 252 241 242Z"/>
+<path fill="#101110" d="M170 264L190 313 171 301 210 354 187 344 231 398 269 411 313 383 310 368 284 378 300 351 277 369 267 345 239 328 265 359Q197 321 170 264"/>
+<path fill="#efe9d8" d="M194 381L250 415 236 394 294 425 281 403 314 419 311 522 268 506 280 532 196 498 177 463Z"/>
+<path fill="#101110" d="M177 379L264 478 233 464 250 492 226 479 255 528 167 507 153 459Z M263 427l24 16-6 28z M293 474l15 13-7 25z"/>
+<path fill="#968f7c" d="M181 402L158 460 180 439 163 490 207 441 187 452 205 427Z"/>
+<path fill="#f2ebdb" d="M184 413L169 441 190 420ZM195 460L181 493 214 447Z"/>
+</g></defs>
+<g filter="url(#rough)">
+<path fill="#c48525" d="M96 213L489 98 464 123 539 109 515 153 552 158 472 212 528 204 111 392 127 352 72 370 113 323 59 333 104 278 74 280 158 231 88 247Z"/>
+<path fill="#9bad98" d="M61 406L486 238 457 260 555 242 527 273 579 269 447 350 505 345 106 506 119 483 69 487 132 435 58 455Z"/>
+<path fill="url(#dots)" d="M38 182L222 114 185 351 36 350ZM388 322L579 255 546 473 359 494Z"/>
+<path d="M39 373L110 308 142 336 231 209 419 361 490 298 512 316 593 181M550 192L593 181 590 225" fill="none" stroke="#e46650" stroke-width="10"/>
+<g id="spray"></g>
+<g transform="rotate(10 310 330)"><use href="#half"/><use href="#half" transform="translate(620 0) scale(-1 1)"/>
+<path fill="#111210" d="M273 324L310 263 350 327 309 392Z"/><path fill="#f5b130" d="M288 319L309 290 332 320 308 366 314 319Z"/>
+<path fill="#fff2cb" d="M288 319L309 290 314 319Z"/>
+<path fill="url(#dots)" d="M168 164L295 208 310 237 246 221ZM345 410L422 365 389 496 310 519Z"/></g>
+<g fill="none" stroke="#f8b533" stroke-width="10" transform="rotate(-13 340 83)"><path d="M276 106L259 39 309 76 336 15 361 72 411 34 396 106Z M272 123L403 121"/><path stroke-width="4" d="M291 117v37m9-39v19m88-15v25"/></g>
+<path stroke="#121211" stroke-width="10" d="M119 513L477 505M180 508v44m15-46v26m235-26v53m10-57v34"/>
+<path stroke="#e76852" stroke-width="7" d="M493 429l37 31m-34 2 31-39M90 164l26 22m-23 2 20-30"/>
+</g></svg></figure></main>
+<footer><b>Investering, tvivl og dyre lærepenge.</b><span>Vi åbner snart. Med forbehold for virkeligheden.</span></footer>
+<script>
+let seed=47;const rand=()=> (seed=seed*16807%2147483647)/2147483647;
+for(let i=0;i<580;i++){
+let a=rand()*6.283,r=.68+rand()*.36,d=document.createElementNS('http://www.w3.org/2000/svg','circle');
+for(let [k,v] of Object.entries({cx:310+288*r*Math.cos(a),cy:302+244*r*Math.sin(a),r:rand()**5*5+.42,fill:['#e9674d','#f6b531','#959d89','#928d80'][i%4]}))d.setAttribute(k,v);
+document.querySelector('#spray').append(d)}
+let n=47;
+document.querySelector('#check').onclick=()=>{
+n++;document.querySelector('#line').textContent=({48:'48 gange. Den havde ikke flyttet sig.',49:'49 gange. Nu flyttede den sig.',50:'50 gange. Den forkerte vej.',51:'51 gange. Jeg investerer langsigtet.'})[n]||n+' gange. Stadig helt rolig.'};
+document.querySelector('#theme').onclick=function(){
+let light=document.body.classList.toggle('light');this.setAttribute('aria-label',light?'Skift til mørkt tema':'Skift til lyst tema');this.firstElementChild.innerHTML=light?'<path d="M20 16A9 9 0 0 1 8 4a9 9 0 1 0 12 12Z"/>':sun};
+const sun=document.querySelector('#theme svg').innerHTML;
+</script></html>
